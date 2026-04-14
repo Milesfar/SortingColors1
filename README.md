@@ -1,1 +1,2 @@
 # SortingColors1
+there are three variables that represent colors from 0,1,2 being red, white, blue respectively. We create all three integer variables, that are all equal to zero. Which would therefore increase depending on how many zeroes, ones, and twos there are. After the for loop is done, we crete a three while loops for each variable whcih each one will insert the corresponding number into the new array while it decreases the number of "zero","one","two". This will be until all variables are 0.
